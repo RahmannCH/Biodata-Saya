@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" role="img" aria-label="Banner Biodata Saya">
+  <rect width="1600" height="640" fill="#0b0620"/>
+  <circle cx="1120" cy="220" r="16" fill="#22d3ee"/><circle cx="1270" cy="220" r="16" fill="#f472b6"/><circle cx="1420" cy="220" r="16" fill="#22d3ee"/><circle cx="1120" cy="370" r="16" fill="#f472b6"/><circle cx="1270" cy="370" r="16" fill="#22d3ee"/><circle cx="1420" cy="370" r="16" fill="#f472b6"/><path d="M1120 220 L1270 370 L1420 220" fill="none" stroke="#22d3ee" stroke-width="8" opacity="0.7"/>
+  <text x="110" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="104" font-weight="700" fill="#f8fafc">Biodata Saya</text>
+  <text x="114" y="360" font-family="Segoe UI, Arial, sans-serif" font-size="42" fill="#22d3ee">Arsip portfolio interaktif</text>
+</svg>
